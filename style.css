@@ -1,0 +1,86 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* === PART 1: RGBA COLORS === */
+
+/* Background Fade Div */
+.background-fade {
+    background-color: rgba(0, 0, 255, 0.5); /* semi-transparent blue */
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+/* Text Shadow with RGBA */
+.shadow-text {
+    color: white;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+}
+
+/* Interactive Button with RGBA */
+.rgba-btn {
+    background-color: rgba(255, 99, 71, 0.9); /* tomato */
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.rgba-btn:hover {
+    background-color: rgba(255, 69, 0, 0.9); /* darker orange-red */
+}
+
+/* === PART 2: TRANSITIONS & ANIMATIONS === */
+
+/* Smooth Hover for Links */
+a {
+    color: yellow;
+    text-decoration: none;
+    transition: color 0.5s ease;
+}
+
+a:hover {
+    color: cyan;
+}
+
+/* Button Click Animation */
+.rgba-btn:active {
+    animation: buttonClick 0.2s ease;
+}
+
+@keyframes buttonClick {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Continuous Rotation for Icon */
+.rotating-icon img {
+    margin-top: 40px;
+    animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
